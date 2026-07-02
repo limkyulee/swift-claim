@@ -88,7 +88,7 @@ services:
       - swift-claim
 
   core-db:
-    image: postgres:16-alpine
+    image: pgvector/pgvector:pg16
     container_name: swift-claim-core-db
     ports:
       - "${CORE_DB_PORT:-5434}:5432"

@@ -5,6 +5,7 @@ BOOTSTRAP_SERVER="${KAFKA_BOOTSTRAP_SERVER:-kafka:9092}"
 TOPICS=(
   "claim.received:3:1"
   "claim.approved:3:1"
+  "payment.failed:3:1"
 )
 
 for topic_config in "${TOPICS[@]}"; do
